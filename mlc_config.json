@@ -1,5 +1,12 @@
 {
-  "aliveStatusCodes": [200, 403, 418, 500, 503],
+  "aliveStatusCodes": [
+    200,
+    403,
+    418,
+    429,
+    500,
+    503
+  ],
   "ignorePatterns": [
     {
       "pattern": "^https://richelbilderbeek.github.io/sim_equation/sim_equation_windows.zip$"
