@@ -4,6 +4,11 @@ site_url = "https://richelbilderbeek.github.io/sim_equation/"
 repo_url = "https://github.com/richelbilderbeek/sim_equation"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Start" = "README.md"},
   "play.md"
