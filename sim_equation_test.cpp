@@ -5,6 +5,9 @@
 // Run with: ./sim_equation_test
 #include <QtTest>
 
+#include <QLabel>
+#include <QTimerEvent>
+
 #include "game_dialog.h"
 
 class sim_equation_test : public QObject
@@ -67,6 +70,24 @@ private slots:
       }
     }
     QVERIFY(w.isVisible());
+  }
+
+  void equation_disappears_over_time()
+  {
+    game_dialog w;
+    w.show();
+    QVERIFY(QTest::qWaitForWindowExposed(&w));
+    QLabel * const text{w.findChild<QLabel*>("label_text")};
+    QVERIFY(text);
+    QTest::mouseClick(&w, Qt::LeftButton);
+    QCOMPARE(text->text(), QString("Yippee!\nAn equation!"));
+    // Each second, the equation has a 1 in 10 chance to disappear
+    for (int i = 0; i != 1000 && text->text().startsWith("Yippee"); ++i)
+    {
+      QTimerEvent e(0);
+      QCoreApplication::sendEvent(&w, &e);
+    }
+    QCOMPARE(text->text(), QString("Yuck! No\nequation!"));
   }
 
   void game_runs_for_a_while()
