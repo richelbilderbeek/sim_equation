@@ -76,3 +76,6 @@ wordlist
 yaml
 yml
 Ångström
+Devlog
+devlog
+itchio
