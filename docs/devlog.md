@@ -4,7 +4,7 @@ The posts of [the devlog on itch.io](https://richelbilderbeek.itch.io/sim-equati
 
 ## Sim Equation v1.1: a new girl, the same equation
 
-2026-12-29.
+2026-12-29. [This post on itch.io](https://richelbilderbeek.itch.io/sim-equation/devlog/1932942/sim-equation-v11-a-new-girl-the-same-equation)
 
 Sim Equation v1.1 is here, and it looks completely different!
 
