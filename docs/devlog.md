@@ -25,6 +25,6 @@ Thanks for playing! Ideas and bugs are welcome at
 
 Sim Equation can now be played in your browser, on [the Sim Equation page on itch.io](https://richelbilderbeek.itch.io/sim-equation)!
 
-Type in an equation and watch it simulated.
+Click to get an equation, but watch out: the equation does not last forever.
 
 From now on, every change to the game is uploaded to itch.io automatically.
