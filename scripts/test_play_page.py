@@ -20,6 +20,9 @@ EQUATION_LABEL = (578, 241, 1228, 461)  # x, y, width, height
 START_TIMEOUT_SECS = 60
 # The equation disappears with a chance of 1 in 10 per second
 EQUATION_TIMEOUT_SECS = 120
+# After a click, the equation can be gone before it is seen: click again then.
+# The chance that this happens each time is 1 in 100000
+MAX_CLICKS = 5
 MAX_DIFF = 6  # Average difference per color channel, from 0 to 255
 MAX_OFFSET = 2  # Pixels, as a screenshot of an element can be a bit bigger
 # Ignore the edge of the label, as it has a frame when there is an equation
@@ -89,6 +92,17 @@ def main():
             return (find_offset(shot, with_equation, box)[0],
                     find_offset(shot, no_equation, box)[0])
 
+        def click_to_get_equation():
+            # The state of the game is the image it resembles most
+            for _ in range(MAX_CLICKS):
+                frame.click(position={"x": 100, "y": 100})
+                time.sleep(1)
+                eq_diff, no_eq_diff = equation_state()
+                if eq_diff < no_eq_diff:
+                    return
+                print("No equation seen after a click")
+            raise AssertionError("Clicking gave no equation")
+
         print("Waiting for the game to show up")
         deadline = time.time() + START_TIMEOUT_SECS
         girl_diff = 255.0
@@ -107,24 +121,18 @@ def main():
         assert min(eq_diff, no_eq_diff) <= MAX_DIFF, "Equation not recognized"
 
         print("Clicking to get an equation")
-        # The state of the game is the image it resembles most
-        frame.click(position={"x": 100, "y": 100})
-        time.sleep(1)
-        eq_diff, no_eq_diff = equation_state()
-        assert eq_diff < no_eq_diff, "Click gave no equation"
+        click_to_get_equation()
 
         print("Waiting for the equation to disappear")
         deadline = time.time() + EQUATION_TIMEOUT_SECS
+        eq_diff, no_eq_diff = equation_state()
         while time.time() < deadline and no_eq_diff > eq_diff:
             time.sleep(1)
             eq_diff, no_eq_diff = equation_state()
         assert no_eq_diff < eq_diff, "Equation stayed"
 
         print("Clicking to get an equation again")
-        frame.click(position={"x": 100, "y": 100})
-        time.sleep(1)
-        eq_diff, no_eq_diff = equation_state()
-        assert eq_diff < no_eq_diff, "Click gave no equation"
+        click_to_get_equation()
         assert not errors, errors
         browser.close()
     print("OK: the game can be played")

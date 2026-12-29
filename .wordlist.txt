@@ -79,3 +79,7 @@ yml
 Devlog
 devlog
 itchio
+GPL
+GoatCounter
+richelbilderbeek
+yippee

@@ -1,0 +1,96 @@
+/* The theme of the website matches the theme of the game:
+   the colors of the dirndl of the girl, with the sprites of the game */
+
+:root {
+  --md-primary-fg-color: #17462f;
+  --md-primary-fg-color--light: #22694a;
+  --md-primary-fg-color--dark: #0c2a1c;
+  --md-primary-bg-color: #fff;
+  --md-accent-fg-color: #d62433;
+}
+
+/* The header is the bodice, with the red ribbon below it */
+.md-header {
+  background-color: var(--md-primary-fg-color);
+  color: #fff;
+  border-bottom: 0.2rem solid #d62433;
+}
+
+.md-footer {
+  background-color: #17462f;
+}
+
+.md-footer-meta {
+  background-color: #0c2a1c;
+}
+
+/* The page title has the sum sign of the equation, which is at (185, 18) in that image.
+   Hover over it and the equation is gone: only the beer is left */
+.md-typeset h1 {
+  color: #17462f;
+  min-height: 2.9rem;
+  padding: 0.6rem 0 0 2.4rem;
+  position: relative;
+}
+
+.md-typeset h1::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3rem;
+  width: 37px;
+  height: 42px;
+  background: url("../sprites/equation.png") no-repeat -183px -20px / 1228px 461px;
+}
+
+.md-typeset h1:hover::before {
+  background: url("../sprites/no_equation.png") no-repeat 4px 0 / 491px 184px;
+}
+
+.md-typeset h2 {
+  color: #b3121f;
+  border-bottom: 0.1rem solid #f5b81d;
+}
+
+.md-content__inner.md-typeset a:not(.headerlink):not(.md-content__button) {
+  color: #b3121f;
+}
+
+.md-content__inner.md-typeset a:not(.headerlink):not(.md-content__button):hover {
+  color: #22694a;
+}
+
+/* Lists have sum signs as bullets */
+.md-typeset ul:not([class]) > li {
+  list-style: none;
+  position: relative;
+}
+
+.md-typeset ul:not([class]) > li::before {
+  content: "";
+  position: absolute;
+  left: -21px;
+  top: 0.2em;
+  width: 15px;
+  height: 18px;
+  background: url("../sprites/equation.png") no-repeat -73px -8px / 491px 184px;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #17462f;
+  color: #fff;
+}
+
+/* The girl with her equation, below each page. She is 800 x 800 pixels in the game,
+   with the equation at (569, 232). Here, all is 5 times smaller */
+.md-content__inner::after {
+  content: "";
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  height: 160px;
+  margin: 2rem auto 0;
+  background:
+    url("../sprites/equation.png") no-repeat 113.8px 46.4px / 245.6px 92.2px,
+    url("../sprites/girl.png") no-repeat 0 0 / 160px 160px;
+}
