@@ -90,16 +90,17 @@ The requirements of these requirements.
 | R7.6 | A CI script checks the spelling of all Markdown files | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L661) |
 | R7.7 | A CI script checks for broken links | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L667) |
 | R7.8 | A CI script checks that the Debian package installs, runs and uninstalls on clean Debian and Ubuntu systems | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L673) |
+| R7.9 | The game's code coverage is displayed as a badge in the root `README.md` file | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L684) |
 
 ## 8. Website
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R8.1 | There is a Zensical website about the game, that is updated by a CI script | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L684) |
-| R8.2 | The 'Play' page has the game, playable in the browser | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L691) |
-| R8.3 | The 'Devlog' page has the posts of the devlog on itch.io, newest first | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L698) |
-| R8.4 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L706) |
-| R8.5 | The website has a page called 'Screenshots', which shows screenshots of new features in later releases | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L713), [2](screenshots/with_equation.png) |
-| R8.6 | The website of the game matches the theme of the game and uses in-game sprites as elements of that theme | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L730), [2](screenshots/website.png) |
+| R8.1 | There is a Zensical website about the game, that is updated by a CI script | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L692) |
+| R8.2 | The 'Play' page has the game, playable in the browser | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L699) |
+| R8.3 | The 'Devlog' page has the posts of the devlog on itch.io, newest first | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L706) |
+| R8.4 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L714) |
+| R8.5 | The website has a page called 'Screenshots', which shows screenshots of new features in later releases | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L721), [2](screenshots/with_equation.png) |
+| R8.6 | The website of the game matches the theme of the game and uses in-game sprites as elements of that theme | Done | [1](https://github.com/richelbilderbeek/sim_equation/blob/main/sim_equation_test.cpp#L738), [2](screenshots/website.png) |
 
 <!-- markdownlint-enable MD013 -->
