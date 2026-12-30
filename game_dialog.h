@@ -1,6 +1,8 @@
 #ifndef GAME_DIALOG_H
 #define GAME_DIALOG_H
 
+#include <memory>
+
 #include <QDialog>
 
 namespace Ui {
@@ -19,7 +21,7 @@ public:
   ~game_dialog();
 
 private:
-  Ui::game_dialog *ui;
+  std::unique_ptr<Ui::game_dialog> ui;
 
   beer_state m_beer_state = beer_state::foam;
 

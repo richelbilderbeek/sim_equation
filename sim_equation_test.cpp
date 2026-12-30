@@ -564,7 +564,11 @@ private slots:
     {
       QVERIFY2(!read(filename).contains("_EXCL_"), qPrintable(filename));
     }
-    QVERIFY(read(".github/workflows/check_build.yaml").contains("--fail-under-line 100"));
+    const QString script{read(".github/workflows/check_build.yaml")};
+    for (const QString text: { "--fail-under-line 100", "--fail-under-branch 100", "start_and_close_game.sh" })
+    {
+      QVERIFY2(script.contains(text), qPrintable(text));
+    }
   }
 
   /// Tests R5.6: The proof of a requirement that is tested by code is a direct link to its test

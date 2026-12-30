@@ -6,7 +6,7 @@
 [![check_links](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_links.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_links.yaml)
 [![Check markdown](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_markdown.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_markdown.yaml)
 [![Check spelling](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_spelling.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/sim_equation/actions/workflows/check_spelling.yaml)
-[![codecov](https://codecov.io/gh/richelbilderbeek/sim_equation/branch/main/graph/badge.svg)](https://codecov.io/gh/richelbilderbeek/sim_equation)
+[![codecov](https://codecov.io/gh/richelbilderbeek/sim_equation/branch/main/graph/badge.svg)](https://app.codecov.io/gh/richelbilderbeek/sim_equation/tree/main)
 [![Create Zensical website](https://github.com/richelbilderbeek/sim_equation/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/sim_equation/actions/workflows/create_zensical_website.yaml)
 
 <!-- markdownlint-enable MD013 -->
