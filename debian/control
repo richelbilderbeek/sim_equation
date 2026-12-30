@@ -1,0 +1,20 @@
+Source: sim-equation
+Section: games
+Priority: optional
+Maintainer: Richèl Bilderbeek <richel@richelbilderbeek.nl>
+Build-Depends: debhelper-compat (= 13), qt6-base-dev
+Standards-Version: 4.6.2
+Homepage: https://richelbilderbeek.github.io/sim_equation/
+Vcs-Git: https://github.com/richelbilderbeek/sim_equation.git
+Vcs-Browser: https://github.com/richelbilderbeek/sim_equation
+Rules-Requires-Root: no
+
+Package: sim-equation
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Recommends: qt6-qpa-plugins, qt6-wayland
+Description: equation simulator game
+ Equations are beautiful. Let's simulate the joy equations bring!
+ .
+ Click to get an equation, but watch out:
+ the equation does not last forever.

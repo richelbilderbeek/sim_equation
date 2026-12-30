@@ -22,10 +22,17 @@ qmake sim_equation.pro
 make
 ```
 
+To build the Debian package, on Debian or Ubuntu:
+
+```bash
+sudo apt install build-essential debhelper qt6-base-dev
+dpkg-buildpackage --build=binary --no-sign
+```
+
 To build the WebAssembly version, do the same with the `qmake` of
 Qt for WebAssembly and the matching version of Emscripten.
 [build_game.yaml](.github/workflows/build_game.yaml)
-shows which versions are used and builds the Linux, Windows and WebAssembly versions.
+shows which versions are used and builds the Linux, Debian, Windows and WebAssembly versions.
 
 ## Files used by continuous integration scripts
 

@@ -615,6 +615,14 @@ private slots:
     QVERIFY(read(".github/workflows/release_itch.yaml").contains("butler push"));
   }
 
+  /// Tests R6.6: The game can be downloaded as a Debian package
+  void game_is_a_debian_package()
+  {
+    QVERIFY(read("docs/README.md").contains("https://richelbilderbeek.github.io/sim_equation/sim_equation.deb"));
+    QVERIFY(read("debian/control").contains("Package: sim-equation"));
+    QVERIFY(read(".github/workflows/create_zensical_website.yaml").contains("name: sim_equation_debian"));
+  }
+
   /// Tests R7.1: A CI script checks that the game builds and that its tests pass
   void ci_builds_and_tests()
   {
@@ -656,6 +664,17 @@ private slots:
   void ci_checks_links()
   {
     QVERIFY(read(".github/workflows/check_links.yaml").contains("link-check"));
+  }
+
+  /// Tests R7.8: A CI script checks that the Debian package installs, runs and uninstalls
+  void ci_checks_the_debian_package()
+  {
+    const QString script{read(".github/workflows/build_game.yaml")};
+    for (const QString text: { "\"debian:13\"", "\"ubuntu:24.04\"", "The package must install",
+      "The installed game must run on a screen", "The package must uninstall" })
+    {
+      QVERIFY2(script.contains(text), qPrintable(text));
+    }
   }
 
   /// Tests R8.1: There is a Zensical website about the game, that is updated by a CI script

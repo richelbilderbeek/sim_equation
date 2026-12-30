@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Sim Equation
+GenericName=Equation simulator game
+Comment=Keep the equation on the screen!
+Exec=/usr/games/sim_equation
+Icon=sim-equation
+Terminal=false
+Categories=Game;Simulation;
+Keywords=equation;mathematics;beauty;

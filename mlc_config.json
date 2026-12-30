@@ -9,6 +9,9 @@
   ],
   "ignorePatterns": [
     {
+      "pattern": "^https://richelbilderbeek.github.io/sim_equation/sim_equation.deb$"
+    },
+    {
       "pattern": "^https://richelbilderbeek.github.io/sim_equation/sim_equation_windows.zip$"
     },
     {

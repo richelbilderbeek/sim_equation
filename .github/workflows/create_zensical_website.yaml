@@ -16,6 +16,7 @@ on:
       - '*.pro'
       - '*.qrc'
       - '*.ui'
+      - 'debian/**'
       - 'docs/**'
       - zensical.toml
 
@@ -46,6 +47,10 @@ jobs:
           name: sim_equation_windows
           path: sim_equation_windows
       - run: zip -r docs/sim_equation_windows.zip sim_equation_windows
+      - uses: actions/download-artifact@v4
+        with:
+          name: sim_equation_debian
+          path: docs
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
